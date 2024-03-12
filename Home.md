@@ -32,5 +32,7 @@ if ur using vs code add this extention edit csv for better view to data
 If u want u can compare the demo files with main file and u can look the diffrence in the code 
 ------------------------------------------------------------------------------------------------------------------------
 Still in process.................
-
+------------------------------------------------------------------------------------------------------------------------
+The project done with this version if you want more professional  way follow this repo - https://github.com/vignesh2914/Linkedin_Scraping_3.0
+ 
 HAPPY CODING HAVE FUN BY scraping !!!!!!!!!!!!!!!!!!!!!!!!!!!!
